@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Журнал студентов - Главная</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <style>
+        .hero-section { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 0;
+        }
+        .feature-card { 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            height: 100%;
+        }
+        .feature-card:hover { 
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .nav-card { 
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            height: 100%;
+        }
+        .nav-card:hover { 
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        .gradient-bg-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .gradient-bg-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .gradient-bg-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .gradient-bg-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .stats-card { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-4">
+                        <i class="bi bi-journal-bookmark"></i> Журнал студентов
+                    </h1>
+                    <p class="lead mb-4">Современная система управления студентами, группами и курсами с расширенным функционалом</p>
+                    <div class="d-flex gap-3">
+                        <a href="/students" class="btn btn-light btn-lg">
+                            <i class="bi bi-people"></i> Начать работу
+                        </a>
+                        <a href="#features" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-info-circle"></i> Узнать больше
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <i class="bi bi-mortarboard" style="font-size: 8rem; opacity: 0.8;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation Cards -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card nav-card gradient-bg-1 text-white">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-people display-1 mb-3"></i>
+                            <h3 class="card-title">Студенты</h3>
+                            <p class="card-text">Управление информацией о студентах, поиск, фильтрация и пагинация</p>
+                            <a href="/students" class="btn btn-light">
+                                <i class="bi bi-arrow-right"></i> Перейти к студентам
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card nav-card gradient-bg-2 text-white">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-collection display-1 mb-3"></i>
+                            <h3 class="card-title">Группы</h3>
+                            <p class="card-text">Управление учебными группами и их описанием</p>
+                            <a href="/groups" class="btn btn-light">
+                                <i class="bi bi-arrow-right"></i> Перейти к группам
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card nav-card gradient-bg-3 text-white">
+                        <div class="card-body text-center p-4">
+                            <i class="bi bi-book display-1 mb-3"></i>
+                            <h3 class="card-title">Курсы</h3>
+                            <p class="card-text">Управление учебными курсами и их характеристиками</p>
+                            <a href="/courses" class="btn btn-light">
+                                <i class="bi bi-arrow-right"></i> Перейти к курсам
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="display-5 fw-bold mb-3">
+                        <i class="bi bi-star"></i> Возможности системы
+                    </h2>
+                    <p class="lead text-muted">Полный набор инструментов для эффективного управления образовательным процессом</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-1 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-search fs-4"></i>
+                            </div>
+                            <h5 class="card-title">Поиск и фильтрация</h5>
+                            <p class="card-text">Поиск по различным параметрам, фильтрация по группам, курсам и статусу</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-2 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-list-ul fs-4"></i>
+                            </div>
+                            <h5 class="card-title">Пагинация</h5>
+                            <p class="card-text">Удобная навигация по страницам с настраиваемым размером (минимум 10 элементов)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-3 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-trash fs-4"></i>
+                            </div>
+                            <h5 class="card-title">Удаление</h5>
+                            <p class="card-text">Логическое и физическое удаление записей, множественное удаление</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-4 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-arrow-clockwise fs-4"></i>
+                            </div>
+                            <h5 class="card-title">Восстановление</h5>
+                            <p class="card-text">Возможность восстановления логически удаленных записей</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-1 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-diagram-3 fs-4"></i>
+                            </div>
+                            <h5 class="card-title">Связи</h5>
+                            <p class="card-text">Связи между студентами, группами и курсами</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card feature-card h-100">
+                        <div class="card-body text-center p-4">
+                            <div class="gradient-bg-2 text-white rounded-circle d-inline-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-database fs-4"></i>
+                            </div>
+                            <h5 class="card-title">База данных</h5>
+                            <p class="card-text">Использование H2 базы данных с JPA для надежного хранения данных</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="bi bi-journal-bookmark"></i> Журнал студентов</h5>
+                    <p class="mb-0">Система управления образовательным процессом</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">© 2024 Все права защищены</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
